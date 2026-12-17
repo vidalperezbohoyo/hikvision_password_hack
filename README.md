@@ -60,7 +60,7 @@ strings configuration_decrypted.bin
 
 This may expose sensitive configuration information, including stored credentials, depending on the firmware and configuration format.
 
-## Decrypting the Configuration Manually
+## Decrypting the Configuration Manually (Explanation)
 
 The decryption process consists of three steps:
 
