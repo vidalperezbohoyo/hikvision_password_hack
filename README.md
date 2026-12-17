@@ -1,4 +1,4 @@
-# Hikvision Configuration Decryption
+# Hikvision Configuration Decryption Hack
 
 A Python utility for retrieving and decrypting Hikvision camera configuration backups on devices affected by **CVE-2017-7921**.
 
