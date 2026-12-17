@@ -24,9 +24,9 @@ For example:
 ```
 python3 hack.py 192.168.0.14
 ```
-Now you have a .bin file and has to be read with:
+Now you have a "configuration_decrypted.bin" file and has to be read with:
 ```
-
+strings configuration_decrypted.bin
 ```
 Here you can find all the configuration, including the clear-text passwords for all users ;)
 
