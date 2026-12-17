@@ -1,4 +1,4 @@
-# hikvision_password_hack CVE-2017-7921
+# Hikvision Password Hack CVE-2017-7921
 Exploits the CVE-2017-7921 vulnerability. Only works on semi-old firmwares like mine. On older firmwares you can use [hikvision-keygen](https://github.com/nnsee/hikvision-keygen)
 
 ## My device
